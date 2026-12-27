@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/uxzwal/leetcode/tree/master/0204-count-primes) |
 | [0223-rectangle-area](https://github.com/uxzwal/leetcode/tree/master/0223-rectangle-area) |
 | [0224-basic-calculator](https://github.com/uxzwal/leetcode/tree/master/0224-basic-calculator) |
+| [0226-invert-binary-tree](https://github.com/uxzwal/leetcode/tree/master/0226-invert-binary-tree) |
 | [0233-number-of-digit-one](https://github.com/uxzwal/leetcode/tree/master/0233-number-of-digit-one) |
 | [0241-different-ways-to-add-parentheses](https://github.com/uxzwal/leetcode/tree/master/0241-different-ways-to-add-parentheses) |
 | [0263-ugly-number](https://github.com/uxzwal/leetcode/tree/master/0263-ugly-number) |
@@ -121,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0212-word-search-ii](https://github.com/uxzwal/leetcode/tree/master/0212-word-search-ii) |
 | [0214-shortest-palindrome](https://github.com/uxzwal/leetcode/tree/master/0214-shortest-palindrome) |
 | [0224-basic-calculator](https://github.com/uxzwal/leetcode/tree/master/0224-basic-calculator) |
+| [0226-invert-binary-tree](https://github.com/uxzwal/leetcode/tree/master/0226-invert-binary-tree) |
 | [0241-different-ways-to-add-parentheses](https://github.com/uxzwal/leetcode/tree/master/0241-different-ways-to-add-parentheses) |
 | [0242-valid-anagram](https://github.com/uxzwal/leetcode/tree/master/0242-valid-anagram) |
 | [0678-valid-parenthesis-string](https://github.com/uxzwal/leetcode/tree/master/0678-valid-parenthesis-string) |
@@ -805,6 +807,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0173-binary-search-tree-iterator](https://github.com/uxzwal/leetcode/tree/master/0173-binary-search-tree-iterator) |
 | [0224-basic-calculator](https://github.com/uxzwal/leetcode/tree/master/0224-basic-calculator) |
 | [0225-implement-stack-using-queues](https://github.com/uxzwal/leetcode/tree/master/0225-implement-stack-using-queues) |
+| [0226-invert-binary-tree](https://github.com/uxzwal/leetcode/tree/master/0226-invert-binary-tree) |
 | [0678-valid-parenthesis-string](https://github.com/uxzwal/leetcode/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/uxzwal/leetcode/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/uxzwal/leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
