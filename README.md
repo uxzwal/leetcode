@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0877-stone-game](https://github.com/uxzwal/leetcode/tree/master/0877-stone-game) |
 | [0883-projection-area-of-3d-shapes](https://github.com/uxzwal/leetcode/tree/master/0883-projection-area-of-3d-shapes) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/uxzwal/leetcode/tree/master/1015-smallest-integer-divisible-by-k) |
+| [1140-stone-game-ii](https://github.com/uxzwal/leetcode/tree/master/1140-stone-game-ii) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/uxzwal/leetcode/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1406-stone-game-iii](https://github.com/uxzwal/leetcode/tree/master/1406-stone-game-iii) |
 | [1510-stone-game-iv](https://github.com/uxzwal/leetcode/tree/master/1510-stone-game-iv) |
@@ -275,6 +276,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0877-stone-game](https://github.com/uxzwal/leetcode/tree/master/0877-stone-game) |
 | [0883-projection-area-of-3d-shapes](https://github.com/uxzwal/leetcode/tree/master/0883-projection-area-of-3d-shapes) |
 | [0994-rotting-oranges](https://github.com/uxzwal/leetcode/tree/master/0994-rotting-oranges) |
+| [1140-stone-game-ii](https://github.com/uxzwal/leetcode/tree/master/1140-stone-game-ii) |
 | [1254-number-of-closed-islands](https://github.com/uxzwal/leetcode/tree/master/1254-number-of-closed-islands) |
 | [1357-apply-discount-every-n-orders](https://github.com/uxzwal/leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [1386-cinema-seat-allocation](https://github.com/uxzwal/leetcode/tree/master/1386-cinema-seat-allocation) |
@@ -380,6 +382,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0209-minimum-size-subarray-sum](https://github.com/uxzwal/leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/uxzwal/leetcode/tree/master/0238-product-of-array-except-self) |
 | [0560-subarray-sum-equals-k](https://github.com/uxzwal/leetcode/tree/master/0560-subarray-sum-equals-k) |
+| [1140-stone-game-ii](https://github.com/uxzwal/leetcode/tree/master/1140-stone-game-ii) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/uxzwal/leetcode/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/uxzwal/leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2485-find-the-pivot-integer](https://github.com/uxzwal/leetcode/tree/master/2485-find-the-pivot-integer) |
@@ -432,6 +435,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0678-valid-parenthesis-string](https://github.com/uxzwal/leetcode/tree/master/0678-valid-parenthesis-string) |
 | [0877-stone-game](https://github.com/uxzwal/leetcode/tree/master/0877-stone-game) |
 | [0940-distinct-subsequences-ii](https://github.com/uxzwal/leetcode/tree/master/0940-distinct-subsequences-ii) |
+| [1140-stone-game-ii](https://github.com/uxzwal/leetcode/tree/master/1140-stone-game-ii) |
 | [1406-stone-game-iii](https://github.com/uxzwal/leetcode/tree/master/1406-stone-game-iii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/uxzwal/leetcode/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1510-stone-game-iv](https://github.com/uxzwal/leetcode/tree/master/1510-stone-game-iv) |
@@ -1168,6 +1172,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0486-predict-the-winner](https://github.com/uxzwal/leetcode/tree/master/0486-predict-the-winner) |
 | [0877-stone-game](https://github.com/uxzwal/leetcode/tree/master/0877-stone-game) |
+| [1140-stone-game-ii](https://github.com/uxzwal/leetcode/tree/master/1140-stone-game-ii) |
 | [1406-stone-game-iii](https://github.com/uxzwal/leetcode/tree/master/1406-stone-game-iii) |
 | [1510-stone-game-iv](https://github.com/uxzwal/leetcode/tree/master/1510-stone-game-iv) |
 ## Game Theory
@@ -1175,6 +1180,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0486-predict-the-winner](https://github.com/uxzwal/leetcode/tree/master/0486-predict-the-winner) |
 | [0877-stone-game](https://github.com/uxzwal/leetcode/tree/master/0877-stone-game) |
+| [1140-stone-game-ii](https://github.com/uxzwal/leetcode/tree/master/1140-stone-game-ii) |
 | [1406-stone-game-iii](https://github.com/uxzwal/leetcode/tree/master/1406-stone-game-iii) |
 | [1510-stone-game-iv](https://github.com/uxzwal/leetcode/tree/master/1510-stone-game-iv) |
 ## Zero-Sum Game
@@ -1182,6 +1188,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0486-predict-the-winner](https://github.com/uxzwal/leetcode/tree/master/0486-predict-the-winner) |
 | [0877-stone-game](https://github.com/uxzwal/leetcode/tree/master/0877-stone-game) |
+| [1140-stone-game-ii](https://github.com/uxzwal/leetcode/tree/master/1140-stone-game-ii) |
 | [1406-stone-game-iii](https://github.com/uxzwal/leetcode/tree/master/1406-stone-game-iii) |
 | [1510-stone-game-iv](https://github.com/uxzwal/leetcode/tree/master/1510-stone-game-iv) |
 ## Bitmask
