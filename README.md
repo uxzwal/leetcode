@@ -145,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2262-total-appeal-of-a-string](https://github.com/uxzwal/leetcode/tree/master/2262-total-appeal-of-a-string) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/uxzwal/leetcode/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2844-minimum-operations-to-make-a-special-number](https://github.com/uxzwal/leetcode/tree/master/2844-minimum-operations-to-make-a-special-number) |
+| [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/uxzwal/leetcode/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/uxzwal/leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/uxzwal/leetcode/tree/master/3348-smallest-divisible-digit-product-ii) |
 | [3498-reverse-degree-of-a-string](https://github.com/uxzwal/leetcode/tree/master/3498-reverse-degree-of-a-string) |
@@ -170,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2571-minimum-operations-to-reduce-an-integer-to-0](https://github.com/uxzwal/leetcode/tree/master/2571-minimum-operations-to-reduce-an-integer-to-0) |
 | [2844-minimum-operations-to-make-a-special-number](https://github.com/uxzwal/leetcode/tree/master/2844-minimum-operations-to-make-a-special-number) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/uxzwal/leetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
+| [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/uxzwal/leetcode/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/uxzwal/leetcode/tree/master/3348-smallest-divisible-digit-product-ii) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/uxzwal/leetcode/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/uxzwal/leetcode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -441,6 +443,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/uxzwal/leetcode/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2571-minimum-operations-to-reduce-an-integer-to-0](https://github.com/uxzwal/leetcode/tree/master/2571-minimum-operations-to-reduce-an-integer-to-0) |
 | [2846-minimum-edge-weight-equilibrium-queries-in-a-tree](https://github.com/uxzwal/leetcode/tree/master/2846-minimum-edge-weight-equilibrium-queries-in-a-tree) |
+| [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/uxzwal/leetcode/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3363-find-the-maximum-number-of-fruits-collected](https://github.com/uxzwal/leetcode/tree/master/3363-find-the-maximum-number-of-fruits-collected) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/uxzwal/leetcode/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3524-find-x-value-of-array-i](https://github.com/uxzwal/leetcode/tree/master/3524-find-x-value-of-array-i) |
@@ -670,6 +673,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0283-move-zeroes](https://github.com/uxzwal/leetcode/tree/master/0283-move-zeroes) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/uxzwal/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/uxzwal/leetcode/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
+| [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/uxzwal/leetcode/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 ## Manacher
 |  |
 | ------- |
