@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2843-count-symmetric-integers](https://github.com/uxzwal/leetcode/tree/master/2843-count-symmetric-integers) |
 | [2844-minimum-operations-to-make-a-special-number](https://github.com/uxzwal/leetcode/tree/master/2844-minimum-operations-to-make-a-special-number) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/uxzwal/leetcode/tree/master/3345-smallest-divisible-digit-product-i) |
+| [3348-smallest-divisible-digit-product-ii](https://github.com/uxzwal/leetcode/tree/master/3348-smallest-divisible-digit-product-ii) |
 | [3360-stone-removal-game](https://github.com/uxzwal/leetcode/tree/master/3360-stone-removal-game) |
 | [3524-find-x-value-of-array-i](https://github.com/uxzwal/leetcode/tree/master/3524-find-x-value-of-array-i) |
 | [3525-find-x-value-of-array-ii](https://github.com/uxzwal/leetcode/tree/master/3525-find-x-value-of-array-ii) |
@@ -144,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/uxzwal/leetcode/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2844-minimum-operations-to-make-a-special-number](https://github.com/uxzwal/leetcode/tree/master/2844-minimum-operations-to-make-a-special-number) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/uxzwal/leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3348-smallest-divisible-digit-product-ii](https://github.com/uxzwal/leetcode/tree/master/3348-smallest-divisible-digit-product-ii) |
 | [3498-reverse-degree-of-a-string](https://github.com/uxzwal/leetcode/tree/master/3498-reverse-degree-of-a-string) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/uxzwal/leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/uxzwal/leetcode/tree/master/3863-minimum-operations-to-sort-a-string) |
@@ -167,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2571-minimum-operations-to-reduce-an-integer-to-0](https://github.com/uxzwal/leetcode/tree/master/2571-minimum-operations-to-reduce-an-integer-to-0) |
 | [2844-minimum-operations-to-make-a-special-number](https://github.com/uxzwal/leetcode/tree/master/2844-minimum-operations-to-make-a-special-number) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/uxzwal/leetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
+| [3348-smallest-divisible-digit-product-ii](https://github.com/uxzwal/leetcode/tree/master/3348-smallest-divisible-digit-product-ii) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/uxzwal/leetcode/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/uxzwal/leetcode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Array
@@ -830,6 +833,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0212-word-search-ii](https://github.com/uxzwal/leetcode/tree/master/0212-word-search-ii) |
 | [0216-combination-sum-iii](https://github.com/uxzwal/leetcode/tree/master/0216-combination-sum-iii) |
 | [1096-brace-expansion-ii](https://github.com/uxzwal/leetcode/tree/master/1096-brace-expansion-ii) |
+| [3348-smallest-divisible-digit-product-ii](https://github.com/uxzwal/leetcode/tree/master/3348-smallest-divisible-digit-product-ii) |
 ## Stack
 |  |
 | ------- |
@@ -1096,6 +1100,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0204-count-primes](https://github.com/uxzwal/leetcode/tree/master/0204-count-primes) |
 | [2523-closest-prime-numbers-in-range](https://github.com/uxzwal/leetcode/tree/master/2523-closest-prime-numbers-in-range) |
+| [3348-smallest-divisible-digit-product-ii](https://github.com/uxzwal/leetcode/tree/master/3348-smallest-divisible-digit-product-ii) |
 ## Primality Test
 |  |
 | ------- |
