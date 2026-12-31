@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0223-rectangle-area](https://github.com/uxzwal/leetcode/tree/master/0223-rectangle-area) |
 | [0224-basic-calculator](https://github.com/uxzwal/leetcode/tree/master/0224-basic-calculator) |
 | [0226-invert-binary-tree](https://github.com/uxzwal/leetcode/tree/master/0226-invert-binary-tree) |
+| [0231-power-of-two](https://github.com/uxzwal/leetcode/tree/master/0231-power-of-two) |
 | [0233-number-of-digit-one](https://github.com/uxzwal/leetcode/tree/master/0233-number-of-digit-one) |
 | [0241-different-ways-to-add-parentheses](https://github.com/uxzwal/leetcode/tree/master/0241-different-ways-to-add-parentheses) |
 | [0263-ugly-number](https://github.com/uxzwal/leetcode/tree/master/0263-ugly-number) |
@@ -498,6 +499,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0191-number-of-1-bits](https://github.com/uxzwal/leetcode/tree/master/0191-number-of-1-bits) |
 | [0201-bitwise-and-of-numbers-range](https://github.com/uxzwal/leetcode/tree/master/0201-bitwise-and-of-numbers-range) |
 | [0222-count-complete-tree-nodes](https://github.com/uxzwal/leetcode/tree/master/0222-count-complete-tree-nodes) |
+| [0231-power-of-two](https://github.com/uxzwal/leetcode/tree/master/0231-power-of-two) |
 | [0371-sum-of-two-integers](https://github.com/uxzwal/leetcode/tree/master/0371-sum-of-two-integers) |
 | [0672-bulb-switcher-ii](https://github.com/uxzwal/leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1386-cinema-seat-allocation](https://github.com/uxzwal/leetcode/tree/master/1386-cinema-seat-allocation) |
@@ -619,6 +621,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0203-remove-linked-list-elements](https://github.com/uxzwal/leetcode/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/uxzwal/leetcode/tree/master/0206-reverse-linked-list) |
 | [0224-basic-calculator](https://github.com/uxzwal/leetcode/tree/master/0224-basic-calculator) |
+| [0231-power-of-two](https://github.com/uxzwal/leetcode/tree/master/0231-power-of-two) |
 | [0233-number-of-digit-one](https://github.com/uxzwal/leetcode/tree/master/0233-number-of-digit-one) |
 | [0241-different-ways-to-add-parentheses](https://github.com/uxzwal/leetcode/tree/master/0241-different-ways-to-add-parentheses) |
 | [0486-predict-the-winner](https://github.com/uxzwal/leetcode/tree/master/0486-predict-the-winner) |
