@@ -1050,6 +1050,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0133-clone-graph](https://github.com/uxzwal/leetcode/tree/master/0133-clone-graph) |
 | [0207-course-schedule](https://github.com/uxzwal/leetcode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/uxzwal/leetcode/tree/master/0210-course-schedule-ii) |
+| [1791-find-center-of-star-graph](https://github.com/uxzwal/leetcode/tree/master/1791-find-center-of-star-graph) |
 | [3310-remove-methods-from-project](https://github.com/uxzwal/leetcode/tree/master/3310-remove-methods-from-project) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/uxzwal/leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Brute-Force Search
