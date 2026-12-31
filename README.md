@@ -279,6 +279,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0219-contains-duplicate-ii](https://github.com/uxzwal/leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0220-contains-duplicate-iii](https://github.com/uxzwal/leetcode/tree/master/0220-contains-duplicate-iii) |
 | [0221-maximal-square](https://github.com/uxzwal/leetcode/tree/master/0221-maximal-square) |
+| [0228-summary-ranges](https://github.com/uxzwal/leetcode/tree/master/0228-summary-ranges) |
 | [0229-majority-element-ii](https://github.com/uxzwal/leetcode/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/uxzwal/leetcode/tree/master/0238-product-of-array-except-self) |
 | [0240-search-a-2d-matrix-ii](https://github.com/uxzwal/leetcode/tree/master/0240-search-a-2d-matrix-ii) |
